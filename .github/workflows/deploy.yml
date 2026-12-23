@@ -7,7 +7,7 @@ permissions:
 on:
   workflow_dispatch:
   push:
-    branches: 'svelte-refactor'
+    branches: 'master'
 
 jobs:
   build_site:
